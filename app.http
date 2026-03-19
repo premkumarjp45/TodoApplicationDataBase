@@ -1,0 +1,74 @@
+
+
+ 
+### Completed
+GET http://localhost:3000/ 
+
+
+### Completed
+GET http://localhost:3000/todos/?status=TO%20DO
+
+### Completed
+GET http://localhost:3000/todos/?priority=HIGH
+
+
+
+### Completed
+GET http://localhost:3000/todos/?priority=HIGH&status=IN%20PROGRESS
+
+
+
+### Completed
+GET http://localhost:3000/todos/?search_q=theme
+
+
+
+
+### Completed 
+GET http://localhost:3000/todos/2
+
+
+
+
+### Completed
+POST http://localhost:3000/todos/
+Content-Type:application/json
+{
+  "id": 2,
+  "todo": "Finalize event theme",
+  "priority": "LOW",
+  "status": "TO DO"
+}
+
+
+
+
+
+### Completed
+PUT http://localhost:3000/todos/1/
+Content-Type:application/json
+{
+  "status": "DONE"
+}
+
+
+### Completed
+PUT http://localhost:3000/todos/1/
+Content-Type:application/json
+{
+  "priority": "HIGH"
+}
+
+
+
+### Completed
+PUT http://localhost:3000/todos/1/
+Content-Type:application/json
+{
+ "todo": "Some task"
+}
+
+
+
+### Completed
+DELETE http://localhost:3000/todos/1/
